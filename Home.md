@@ -1,4 +1,3 @@
 Welcome to the sam wiki!
 
-
-[text](Configuration)
+[How2 configure](Configuration)
