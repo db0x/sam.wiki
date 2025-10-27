@@ -1,3 +1,4 @@
 Welcome to the sam wiki!
 
-# TEST TEST TEST
+
+[text](Configuration)
